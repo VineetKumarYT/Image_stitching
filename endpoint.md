@@ -1,0 +1,1 @@
+endpoint: http://127.0.0.1:5000/zydusproductdetectionbyproductcode?product_code=ZYMTCTNYCIL&image_url=https://lisimagenewv2.loveinstore.com//LISImages/12_2024/LIS235/CategoryTrackingV2/8610_1733211917020.jpg
